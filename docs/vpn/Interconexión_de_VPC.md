@@ -115,9 +115,9 @@ Por tanto, si queremos que todas las VPC de una arquitectura puedan comunicarse 
 
 El número de conexiones necesarias para conectar completamente un conjunto de VPC es:
 
-\[
-N=\frac{n(n-1)}{2}
-\]
+$$
+N = \frac{n(n-1)}{2}
+$$
 
 Donde *n* representa el número de VPC.
 
