@@ -57,7 +57,7 @@ Para evitar costos innecesarios, cada alumno debe:
 
 ## Paso 6: Responde a las preguntas...
 
-... de la sección «Entrega» :wink:
+... de la sección «Entrega» 😉
 
 &nbsp;
 

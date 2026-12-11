@@ -8,7 +8,7 @@ En esta práctica vamos a crear una primera VPC, y dentro de ella definiremos do
 ![Esquema práctica](../img/ARN-Práctica1.01.svg)
 
 
-Debes entregar en esta práctica un archivo PDF donde expliques el proceso de creación de todos los elementos requeridos (VPC, subredes). **No es necesario que el documento contenga ninguna captura de pantalla.**
+Debes entregar en esta práctica un archivo PDF donde expliques el proceso de creación de todos los elementos requeridos (VPC, subredes). **No incluyas capturas de pantalla en tu documento** (se penalizará).
 
 Indica en tu documento todos los datos de cada elemento: nombre (dado por ti), ID de AWS del elemento, y características (rango de direcciones IP, conexiones, etcétera).
 

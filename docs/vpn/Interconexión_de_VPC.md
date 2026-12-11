@@ -191,6 +191,7 @@ Los tipos de conexiones más habituales son:
 - **VPC Attachment:** conecta una VPC con Transit Gateway.
 - **VPN Attachment:** conecta una red externa mediante una VPN.
 - **Direct Connect Gateway Attachment:** permite integrar una conexión AWS Direct Connect mediante un Direct Connect Gateway.
+(Veremos en otro tema tanto VPN como AWS Direct Connect)
 - **Peering Attachment:** permite conectar dos instancias de Transit Gateway, incluso situadas en regiones diferentes.
 
 También existen otros tipos de _attachment,_ como Transit Gateway Connect, destinados a integraciones de red más específicas.
