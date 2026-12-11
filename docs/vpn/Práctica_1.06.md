@@ -124,7 +124,7 @@ En la consola de **CloudWatch**, elimina las alarmas y métricas personalizadas 
 
 ## Paso 8: Responde a las preguntas...
 
-... de la sección «Entrega» :wink:
+... de la sección «Entrega» 😉
 
 &nbsp;
 

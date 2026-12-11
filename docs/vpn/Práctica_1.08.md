@@ -139,11 +139,11 @@ No olvides indicar en tu documento todos los datos de cada elemento: nombre (dad
 
 - Usa herramientas como **VPC Flow Logs** para observar el tráfico.
 - Optativo: Configura métricas personalizadas en **CloudWatch** para monitorizar el uso del Endpoint Service.
-- Haz una captura bonita para la entrega. :wink:
+- Haz una captura bonita para la entrega. 😉
 
 ## Paso 8: responde a las preguntas...
 
-... de la sección «Entrega» :wink:
+... de la sección «Entrega» 😉
 
 &nbsp;
 

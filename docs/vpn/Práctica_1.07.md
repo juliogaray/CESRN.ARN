@@ -123,11 +123,11 @@ No olvides indicar en tu documento todos los datos de cada elemento: nombre (dad
    - Gráficos para las métricas personalizadas creadas (por ejemplo, `TraficoRechazado`).
    - Gráficos de métricas estándar como **NetworkIn** y **NetworkOut** para las instancias EC2.
 
-Haz una captura bonita para la entrega. :wink:
+Haz una captura bonita para la entrega. 😉
 
 ## Paso 8: responde a las preguntas...
 
-... de la sección «Entrega» :wink:
+... de la sección «Entrega» 😉
 
 ¡Y las del paso 3, ojo!
 
